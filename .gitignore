@@ -34,6 +34,11 @@ yarn-error.log*
 .env*
 data/
 
+# database
+*.db
+*.db-journal
+dev.db
+
 # vercel
 .vercel
 
